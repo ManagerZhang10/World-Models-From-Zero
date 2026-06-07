@@ -23,7 +23,6 @@ Each paper note should answer:
 
 Do not paste large chunks from papers. Explain in your own words and link the original source.
 
-## Resume-Safety Rule
+## Accuracy Rule
 
-Do not inflate claims. A learning demo is not production deployment. A paper note is not model training. A star count should only be written after it is verified.
-
+Do not inflate claims. A learning demo is not production deployment. A paper note is not model training. If a note includes benchmark numbers or project status, link the original source and keep the wording precise.

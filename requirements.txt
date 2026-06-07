@@ -1,2 +1,1 @@
-# The MVP labs use only the Python standard library.
-
+# The first-version labs use only the Python standard library.

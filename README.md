@@ -36,15 +36,15 @@ For job preparation, the practical question is not just "what is a world model?"
 
 > What is the state, what is the action, what future is predicted, and how does the prediction help planning, control, data generation, or evaluation?
 
-## MVP Contents
+## What You Can Learn
 
-| Module | Status | Value |
-| --- | --- | --- |
-| Roadmap | Started | Maps classic model-based RL to modern physical AI |
-| Paper notes | Started | 12 key papers with Chinese deep-dive notes |
-| Labs | Started | 3 CPU-friendly toy experiments |
-| Interview pack | Started | Common questions and answer skeletons |
-| Repo checks | Started | Schema and link checks for maintainability |
+| Module | What it gives you |
+| --- | --- |
+| Roadmap | A structured path from classic model-based RL to modern physical AI |
+| Paper notes | Key papers explained by mechanism, not just abstract summaries |
+| Labs | CPU-friendly toy experiments for latent dynamics, planning, and JEPA-style prediction |
+| Interview pack | Answer skeletons for common world-model and embodied-AI questions |
+| Paper index | A compact map for choosing what to read for a target role |
 
 ## Paper Tracks
 
@@ -58,7 +58,7 @@ For job preparation, the practical question is not just "what is a world model?"
 No heavy dependencies are required for the first version.
 
 ```bash
-cd MyProject/World-Models-From-Zero
+cd World-Models-From-Zero
 python3 labs/01_latent_dynamics/run.py --quick
 python3 labs/02_imagination_planning/run.py --quick
 python3 labs/03_jepa_latent_prediction/run.py --quick
@@ -66,19 +66,19 @@ python3 scripts/check_repo.py
 python3 -m unittest discover -s tests
 ```
 
-## Project Philosophy
+## How To Use This For Job Preparation
 
-- Explain the route before listing papers.
+1. Start with the [job-oriented roadmap](./docs/roadmap/job_oriented_roadmap.md) to understand the main technical branches.
+2. Pick 6-8 papers from `data/papers.yaml` that match your target role: robotics, autonomous driving, video world models, or model-based RL.
+3. Read the notes before reading full papers so you know what mechanism to look for.
+4. Run the three labs and rewrite the results in your own words: state, action, prediction target, and how prediction supports planning or control.
+5. Use the [interview Q&A](./docs/interview/world_model_interview_qa.md) to turn paper knowledge into answers.
+6. Build your own short write-up or portfolio demo from what you learned.
+
+## Learning Principles
+
+- Understand the route before collecting more papers.
 - Prefer mechanisms over hype.
+- Always ask: what is the state, what is the action, what future is predicted, and how is the prediction used?
 - Use tiny experiments to make interview answers concrete.
-- Separate author claims from our interpretation.
-- Keep resume claims evidence-backed: no fake star counts, no fake production use, no fake model training.
-
-## Suggested Resume Wording
-
-Use only after the repository is public and the artifacts exist:
-
-> Founded and maintained `World-Models-From-Zero`, a job-oriented open-source roadmap for World Models and Embodied AI, covering key lines such as model-based RL, JEPA-style latent prediction, generative world simulation, and robot-learning world models. Built paper deep-dives, runnable minimal labs, and interview notes to help beginners build a practical technical map for embodied AI roles.
-
-Update the wording with real star count, contributors, and traffic only after they are verified.
-
+- Separate what the paper proves from what the field still needs to solve.

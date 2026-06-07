@@ -9,17 +9,16 @@
 - 想在面试里把 Dreamer、MuZero、JEPA、Genie、Cosmos、V-JEPA 这些路线讲清楚的人；
 - 想跑几个小实验，证明自己不是只背概念的人。
 
-## 为什么用户会 star 这个仓库
+## 这个仓库怎么帮你
 
-用户不是因为“这里有很多论文”而 star。类似论文列表已经很多了。
+如果你正在准备具身智能、机器人、自动驾驶、Physical AI 或世界模型相关岗位，这个仓库可以帮你把学习过程拆成可执行的几步：
 
-用户会 star，是因为这个仓库帮助他少走弯路：
-
-1. 知道世界模型到底在解决什么问题。
-2. 知道具身智能岗位该读哪几条路线。
-3. 知道每篇关键论文在技术演进里的位置。
-4. 知道面试官问“world model 怎么用于 planning / control / data generation”时怎么回答。
-5. 能跑通轻量实验，把抽象概念变成自己的直觉。
+1. 先用路线图建立领域全貌，知道世界模型到底在解决什么问题。
+2. 按岗位方向选择论文路线，区分 RL world model、JEPA、视频世界模拟和机器人 world model。
+3. 通过精读笔记理解每篇关键论文在技术演进里的位置，而不是只记论文标题。
+4. 用轻量实验跑通 latent dynamics、imagination planning、latent prediction，把抽象概念变成可讲的技术直觉。
+5. 用面试问答整理自己的回答，准备研究岗、算法岗或工程岗里的高频追问。
+6. 把学习笔记和实验复盘沉淀成自己的作品集材料，用来支撑简历、内推沟通和面试讲述。
 
 ## 一句话定位
 
@@ -80,18 +79,18 @@ python3 -m unittest discover -s tests
 
 > 世界模型是 agent 内部学习到的环境动力学模型。它把历史观测和动作压到某种状态表示里，预测未来状态、奖励、可达性或视频/3D 场景。这个预测可以用于 imagination training、MPC planning、合成数据生成、策略评估或安全测试。不同论文的差异主要在于状态表示、预测目标、是否 action-conditioned，以及预测结果怎么接到 policy 或 planner。
 
-## 简历包装原则
+## 如何用它准备岗位申请
 
-这个项目的简历价值来自用户价值，不来自“我整理了论文”。
+建议你按下面的顺序使用这个仓库：
 
-可以写：
+1. 先读 [求职路线图](./docs/roadmap/job_oriented_roadmap.md)，把世界模型路线分成 model-based RL、latent prediction、generative world simulation、robot learning 几条主线。
+2. 从 `data/papers.yaml` 里选择和目标岗位最相关的 6-8 篇论文，优先读 note，而不是一上来读所有原文。
+3. 跑通三个 lab，并用自己的话写下：状态是什么、动作是什么、模型预测什么、预测结果如何用于规划或控制。
+4. 用 [面试问答](./docs/interview/world_model_interview_qa.md) 检查自己是否能回答高频问题。
+5. 最后把你自己的理解整理成一个公开学习笔记或小实验 repo，作为投递具身智能 / 世界模型岗位时的作品集证据。
 
-> 发起并维护面向具身智能 / 世界模型求职者的开源学习项目，系统拆解 model-based RL、JEPA-style latent prediction、generative world simulation、robot-learning world models 等关键路线，提供论文精读、轻量实验与面试问答，帮助初学者建立世界模型技术体系。
+你最终应该能产出三类材料：
 
-暂时不要写：
-
-- 没验证过的 star 数；
-- 没有真实 contributors 的社区规模；
-- 没有训练过的大模型或真实机器人结果；
-- 没公开上线前的“开源项目核心贡献人”。
-
+- 一张自己的世界模型技术路线图；
+- 3-5 篇能讲清楚机制和局限性的论文复盘；
+- 1-2 个能展示 world model 基本闭环的轻量实验。
