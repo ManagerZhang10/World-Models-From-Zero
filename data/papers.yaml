@@ -1,0 +1,171 @@
+papers:
+  - id: world-models-2018
+    title: "World Models"
+    year: 2018
+    venue: "arXiv / NeurIPS workshop era"
+    track: "classic-model-based-rl"
+    difficulty: "beginner"
+    prerequisites: ["VAE", "RNN", "reinforcement learning basics"]
+    why_it_matters: "The iconic V-M-C decomposition: compress observations, predict latent dynamics, train a small controller."
+    paper_url: "https://arxiv.org/abs/1803.10122"
+    project_url: "https://worldmodels.github.io/"
+    code_url: ""
+    note_path: "papers/2018_world_models/note.md"
+    status: "draft"
+  - id: planet-2019
+    title: "Learning Latent Dynamics for Planning from Pixels"
+    year: 2019
+    venue: "ICML"
+    track: "classic-model-based-rl"
+    difficulty: "intermediate"
+    prerequisites: ["latent dynamics", "MPC", "variational inference"]
+    why_it_matters: "PlaNet makes planning directly in learned latent space practical from image observations."
+    paper_url: "https://arxiv.org/abs/1811.04551"
+    project_url: "https://planetrl.github.io/"
+    code_url: ""
+    note_path: "papers/2019_planet/note.md"
+    status: "draft"
+  - id: muzero-2019
+    title: "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model"
+    year: 2019
+    venue: "Nature 2020"
+    track: "planning-with-learned-models"
+    difficulty: "intermediate"
+    prerequisites: ["MCTS", "value function", "policy learning"]
+    why_it_matters: "MuZero learns a model only useful for planning, without reconstructing the real environment."
+    paper_url: "https://arxiv.org/abs/1911.08265"
+    project_url: "https://www.nature.com/articles/s41586-020-03051-4"
+    code_url: ""
+    note_path: "papers/2019_muzero/note.md"
+    status: "draft"
+  - id: plan2explore-2020
+    title: "Planning to Explore via Self-Supervised World Models"
+    year: 2020
+    venue: "ICLR"
+    track: "exploration"
+    difficulty: "intermediate"
+    prerequisites: ["Dreamer", "uncertainty", "exploration"]
+    why_it_matters: "Shows world models can drive unsupervised exploration before downstream tasks are known."
+    paper_url: "https://arxiv.org/abs/2005.05960"
+    project_url: ""
+    code_url: ""
+    note_path: "papers/2020_plan2explore/note.md"
+    status: "draft"
+  - id: dreamerv3-2023
+    title: "Mastering Diverse Domains through World Models"
+    year: 2023
+    venue: "arXiv / Nature 2025"
+    track: "scalable-model-based-rl"
+    difficulty: "intermediate"
+    prerequisites: ["actor-critic", "latent imagination", "recurrent state-space models"]
+    why_it_matters: "DreamerV3 demonstrates a single world-model RL algorithm across many domains, including Minecraft."
+    paper_url: "https://arxiv.org/abs/2301.04104"
+    project_url: "https://danijar.com/project/dreamerv3/"
+    code_url: "https://github.com/danijar/dreamerv3"
+    note_path: "papers/2023_dreamerv3/note.md"
+    status: "draft"
+  - id: ijepa-2023
+    title: "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture"
+    year: 2023
+    venue: "CVPR"
+    track: "latent-prediction"
+    difficulty: "intermediate"
+    prerequisites: ["self-supervised learning", "Vision Transformer", "mask prediction"]
+    why_it_matters: "Introduces the JEPA idea: predict abstract representations instead of reconstructing pixels."
+    paper_url: "https://arxiv.org/abs/2301.08243"
+    project_url: "https://ai.meta.com/blog/yann-lecun-ai-model-i-jepa/"
+    code_url: "https://github.com/facebookresearch/ijepa"
+    note_path: "papers/2023_ijepa/note.md"
+    status: "draft"
+  - id: gaia1-2023
+    title: "GAIA-1: A Generative World Model for Autonomous Driving"
+    year: 2023
+    venue: "arXiv"
+    track: "autonomous-driving"
+    difficulty: "intermediate"
+    prerequisites: ["video generation", "autonomous driving", "action conditioning"]
+    why_it_matters: "A clear example of world models as controllable driving scenario generators."
+    paper_url: "https://arxiv.org/abs/2309.17080"
+    project_url: "https://wayve.ai/thinking/gaia-1/"
+    code_url: ""
+    note_path: "papers/2023_gaia1/note.md"
+    status: "draft"
+  - id: genie-2024
+    title: "Genie: Generative Interactive Environments"
+    year: 2024
+    venue: "arXiv / Google DeepMind"
+    track: "interactive-world-generation"
+    difficulty: "intermediate"
+    prerequisites: ["video tokenization", "latent actions", "autoregressive generation"]
+    why_it_matters: "Learns playable action-controllable environments from unlabeled videos."
+    paper_url: "https://arxiv.org/abs/2402.15391"
+    project_url: "https://deepmind.google/research/publications/60474/"
+    code_url: ""
+    note_path: "papers/2024_genie/note.md"
+    status: "draft"
+  - id: sora-world-simulator-2024
+    title: "Video Generation Models as World Simulators"
+    year: 2024
+    venue: "OpenAI technical report"
+    track: "video-world-simulation"
+    difficulty: "beginner"
+    prerequisites: ["diffusion transformers", "video generation", "patch tokens"]
+    why_it_matters: "Popularized the claim that scaled video generation can acquire simulator-like properties."
+    paper_url: "https://openai.com/research/video-generation-models-as-world-simulators"
+    project_url: "https://openai.com/sora"
+    code_url: ""
+    note_path: "papers/2024_sora_world_simulator/note.md"
+    status: "draft"
+  - id: tdmpc2-2024
+    title: "TD-MPC2: Scalable, Robust World Models for Continuous Control"
+    year: 2024
+    venue: "ICLR"
+    track: "continuous-control"
+    difficulty: "advanced"
+    prerequisites: ["MPC", "temporal difference learning", "continuous control"]
+    why_it_matters: "Shows strong scaling and robustness for decoder-free latent world models in continuous control."
+    paper_url: "https://arxiv.org/abs/2310.16828"
+    project_url: "https://www.tdmpc2.com/"
+    code_url: "https://github.com/nicklashansen/tdmpc2"
+    note_path: "papers/2024_tdmpc2/note.md"
+    status: "draft"
+  - id: cosmos-2025
+    title: "Cosmos World Foundation Model Platform for Physical AI"
+    year: 2025
+    venue: "arXiv / NVIDIA"
+    track: "physical-ai-platform"
+    difficulty: "intermediate"
+    prerequisites: ["video generation", "tokenizers", "physical AI"]
+    why_it_matters: "Frames world foundation models as infrastructure for robots, autonomous vehicles, and synthetic data."
+    paper_url: "https://arxiv.org/abs/2501.03575"
+    project_url: "https://www.nvidia.com/en-us/ai/cosmos/"
+    code_url: "https://github.com/NVIDIA/Cosmos"
+    note_path: "papers/2025_cosmos/note.md"
+    status: "draft"
+  - id: vjepa2-2025
+    title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+    year: 2025
+    venue: "arXiv / Meta AI"
+    track: "latent-video-world-model"
+    difficulty: "intermediate"
+    prerequisites: ["JEPA", "video representation learning", "robot planning"]
+    why_it_matters: "Connects web-scale video pretraining with latent action-conditioned planning for robot manipulation."
+    paper_url: "https://arxiv.org/abs/2506.09985"
+    project_url: "https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/"
+    code_url: ""
+    note_path: "papers/2025_vjepa2/note.md"
+    status: "draft"
+  - id: cosmos3-2026
+    title: "Cosmos 3: Omnimodal World Models for Physical AI"
+    year: 2026
+    venue: "arXiv / NVIDIA"
+    track: "physical-ai-platform"
+    difficulty: "advanced"
+    prerequisites: ["Cosmos", "omnimodal modeling", "VLA", "world-action models"]
+    why_it_matters: "A 2026 signal that world models are becoming omnimodal physical-AI backbones, not only video generators."
+    paper_url: "https://arxiv.org/abs/2606.02800"
+    project_url: "https://github.com/nvidia/cosmos"
+    code_url: "https://github.com/nvidia/cosmos"
+    note_path: "papers/2026_cosmos3/note.md"
+    status: "draft"
+
