@@ -49,7 +49,7 @@ For job preparation, the practical question is not just "what is a world model?"
 ## Paper Tracks
 
 - Classic model-based RL: World Models, PlaNet, Dreamer, DreamerV3, MuZero, Plan2Explore, TD-MPC2.
-- Representation-first prediction: I-JEPA, V-JEPA 2.
+- Representation-first prediction: I-JEPA, V-JEPA 2, and the four-part Chinese series [JEPA: from collapse to SADL](./docs/jepa_series/README.md) (JEPA & collapse → LeWorldModel → INTACT → SADL).
 - Generative world simulation: Genie, Sora, Cosmos, Cosmos 3.
 - Embodied and driving applications: GAIA-1, robot-learning surveys, action-conditioned video world models.
 
