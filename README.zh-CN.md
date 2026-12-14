@@ -31,7 +31,7 @@
 | 0. 概念入口 | state、action、transition、latent、planning 是什么 | [求职路线图](./docs/roadmap/job_oriented_roadmap.md) |
 | 1. 经典 RL 世界模型 | 为什么要在模型里想象未来 | World Models、PlaNet、Dreamer、MuZero |
 | 2. 可扩展控制 | 世界模型如何用于连续控制和多任务 | DreamerV3、TD-MPC2 |
-| 3. 表征预测 | 为什么不一定要重建像素 | I-JEPA、V-JEPA 2 |
+| 3. 表征预测 | 为什么不一定要重建像素；为什么最怕表征坍缩 | I-JEPA、V-JEPA 2、[JEPA 四讲：从坍缩到 SADL](./docs/jepa_series/README.md) |
 | 4. 生成式世界模拟 | 视频生成什么时候算 world model | Genie、Sora、Cosmos |
 | 5. 具身落地 | 怎么连到机器人、自动驾驶、Physical AI | GAIA-1、Cosmos 3、Robot Learning Survey |
 
@@ -44,6 +44,7 @@
 ├── data/papers.yaml
 ├── docs/
 │   ├── roadmap/job_oriented_roadmap.md
+│   ├── jepa_series/            # JEPA 四讲：JEPA 与坍缩 → LeWM → INTACT → SADL
 │   └── interview/world_model_interview_qa.md
 ├── papers/
 │   └── <year_paper_slug>/note.md
